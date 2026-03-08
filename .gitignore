@@ -1,0 +1,26 @@
+node_modules
+.npmrc
+**/.npmrc
+.DS_Store
+**/build
+**/dist
+**/es
+**/docs-dist
+**/comDist
+# dumi
+**/.dumi
+**/tmp
+
+.turbo
+
+**/esm-dist
+**/iife-dist
+**/cjs-dist
+
+.cspellcache
+
+pnpm-lock.yaml
+yarn.lock
+
+node_modules/
+dist/
