@@ -1,0 +1,1 @@
+var o={exports:{}};o.exports={sum(t,_){const r=[1,2],[l,e]=r;return console.log("🚀 ~ a1, a2:",l,e?.toExponential()),t+_}};const a=(o.exports==null?{}:o.exports).default||o.exports,n=Object.freeze(Object.defineProperty({__proto__:null,default:a},Symbol.toStringTag,{value:"Module"}));export{a as _,n as a};

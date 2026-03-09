@@ -1,4 +1,4 @@
 import { createRoot } from "react-dom/client";
-import App from "./src/app.tsx";
+import App from "./src/app";
 
 createRoot(document.getElementById("app")!).render(<App />);
